@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Orders | ShopEase</title>
+
+    <link rel="stylesheet" href="/css/orders.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="orders-navbar">
+        <a href="/" class="brand">Shop<span>Ease.</span></a>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/products.html">Shop</a>
+            <a href="/cart.html">Cart</a>
+            <a href="/orders.html" class="active">My Orders</a>
+            <button id="logoutBtn">Logout</button>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <section class="orders-hero">
+        <p class="small-heading">YOUR SHOPPING JOURNEY</p>
+        <h1>My Orders</h1>
+        <p>Track your purchases and view your order history.</p>
+    </section>
+
+    <!-- ORDER CONTENT -->
+    <main class="orders-container">
+
+        <div class="orders-heading">
+            <div>
+                <h2>Order History</h2>
+                <p>All your purchases in one place.</p>
+            </div>
+
+            <a href="/products.html" class="shop-btn">
+                Continue Shopping →
+            </a>
+        </div>
+
+        <!-- LOADING MESSAGE -->
+        <p id="ordersMessage">Loading your orders...</p>
+
+        <!-- ORDERS WILL APPEAR HERE -->
+        <div id="ordersList"></div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="orders-footer">
+        <h2>ShopEase.</h2>
+        <p>Bringing quality and style to your everyday shopping.</p>
+        <p>© 2026 ShopEase. All Rights Reserved.</p>
+    </footer>
+
+    <script src="/js/orders.js"></script>
+
+</body>
+</html>

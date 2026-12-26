@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account | ShopEase</title>
+
+    <link rel="stylesheet" href="/css/register.css">
+</head>
+
+<body>
+
+<div class="register-page">
+
+    <div class="register-container">
+
+        <!-- LEFT PANEL -->
+        <div class="register-left">
+
+            <div class="register-logo">🛍️</div>
+
+            <div class="register-line"></div>
+
+            <h1>Join the ShopEase Family.</h1>
+
+            <p>
+                Create your account and discover
+                amazing products, exclusive collections
+                and a wonderful shopping experience.
+            </p>
+
+            <div class="register-note">
+                ✨ Your next favourite find is waiting!
+            </div>
+
+        </div>
+
+        <!-- RIGHT PANEL -->
+        <div class="register-right">
+
+            <h2>Create Account</h2>
+
+            <p class="register-subtitle">
+                Enter your details to get started.
+            </p>
+
+            <form id="registerForm">
+
+                <div class="register-form-group">
+                    <label for="name">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your full name"
+                        required
+                    >
+                </div>
+
+                <div class="register-form-group">
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="name@example.com"
+                        required
+                    >
+                </div>
+
+                <div class="register-form-group">
+                    <label for="password">Password</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Create a password"
+                        minlength="6"
+                        required
+                    >
+                </div>
+
+                <div class="register-form-group">
+                    <label for="confirmPassword">
+                        Confirm Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        placeholder="Confirm your password"
+                        minlength="6"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="register-btn">
+                    Create Account →
+                </button>
+
+                <p id="registerMessage"></p>
+
+            </form>
+
+            <div class="register-footer">
+                Already have an account?
+                <a href="/login.html">Sign In</a>
+            </div>
+
+            <div class="register-footer">
+                <a href="/">← Back to Home</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="/js/register.js"></script>
+
+</body>
+</html>

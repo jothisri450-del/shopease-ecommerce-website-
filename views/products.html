@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase | Collection</title>
+
+    <link rel="stylesheet" href="/css/products.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="/" class="brand">ShopEase<span>.</span></a>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/products.html" class="selected">Collection</a>
+        <a href="/orders.html">My Orders</a>
+        <a href="/cart.html">Cart <span id="cartCount">0</span></a>
+        <a href="/login.html" class="login-link">Sign In</a>
+    </nav>
+</header>
+
+<main>
+    <section class="intro">
+        <p class="overline">THE ART OF EVERYDAY LIVING</p>
+        <h1>Discover your <em>kind</em><br>of beautiful.</h1>
+        <p class="intro-text">
+            A thoughtful collection of essentials, chosen to bring
+            a little more style to your everyday.
+        </p>
+        <a href="#collection" class="discover-link">Explore the collection <span>↓</span></a>
+    </section>
+
+    <section class="collection" id="collection">
+
+        <div class="collection-heading">
+            <div>
+                <p class="overline">HANDPICKED FOR YOU</p>
+                <h2>Our Collection</h2>
+            </div>
+            <span class="edition">CURATED SELECTION · 2026</span>
+        </div>
+
+        <div class="toolbar">
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="text" id="searchInput" placeholder="Search for something special...">
+            </div>
+
+            <select id="categoryFilter">
+                <option value="">All Categories</option>
+                <option value="Fashion">Fashion</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Footwear">Footwear</option>
+                <option value="Accessories">Accessories</option>
+            </select>
+        </div>
+
+        <div class="products-heading">
+            <h3>Available Products</h3>
+            <span id="productCount">Loading products...</span>
+        </div>
+
+        <div class="product-grid" id="productContainer">
+            <p class="loading-message">Loading our collection...</p>
+        </div>
+
+        <p id="message" class="message"></p>
+    </section>
+</main>
+
+<footer>
+    <a href="/" class="brand">ShopEase<span>.</span></a>
+    <p>Thoughtful shopping. Timeless choices.</p>
+    <small>© 2026 ShopEase. All rights reserved.</small>
+</footer>
+
+<script src="/js/products.js"></script>
+</body>
+</html>
